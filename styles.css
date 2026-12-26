@@ -142,3 +142,4 @@ main:before{z-index:0;opacity:.7}
 @media(prefers-reduced-motion:reduce){.christmas-tree-art{animation:none}}
 .cart-drawer{position:fixed!important;z-index:10!important;right:0;top:0;bottom:0;height:100%;transform:translateX(100%)}
 .cart-drawer.open{transform:translateX(0)}
+.checkout-dialog,dialog#checkout-dialog{position:fixed!important;z-index:20!important;margin:auto;inset:0;max-height:calc(100vh - 30px);overflow:auto}
